@@ -1,0 +1,11 @@
+1. Can you explain Angular 21 architecture? 
+2. Can you explain the difference between Angular 18 and Angular 21?
+3. What is serverside rendering?
+4. What are the important directives are added in Angular 21?**
+5. Can you expalin the difference between Angular 16 vs 18?
+6. What is the use of tsconfig.json file?
+7. Can you explain the concept of package.json file?
+8. How you start the Jasmin framework to load the test runner(Karma)?
+9. In dotnet core nUnit/xUnit is a framework, and unit test is a load runner.
+10.Jasmin is a framework and Karma is a load runner.
+11.What is ECMA script?
